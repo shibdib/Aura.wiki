@@ -4,9 +4,9 @@ Aura is a discord based interactive Text RPG in the EVE Online universe.
 
 Click the pages to the right to see details on the game.
 
-_Currently in Beta_
+Aura is currently in testing. To participate head to [The Official Server](https://discord.gg/uEsBuWD) and type **!!join**. 
 
-# General Tips
+_Testing means stuff could disappear at a moments notice to include ships/accounts, this is not planned but is always a possibility._
 
-* When you die you don't dock, but are placed in space in a rookie ship back in your home region. Any task you were performing is canceled.
+_**Currently in Beta**_
 
